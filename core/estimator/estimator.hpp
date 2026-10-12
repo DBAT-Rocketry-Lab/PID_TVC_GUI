@@ -1,3 +1,4 @@
+#pragma once
 #ifndef CORE_ESTIMATOR_HPP
 #define CORE_ESTIMATOR_HPP
 

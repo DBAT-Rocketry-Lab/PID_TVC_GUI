@@ -107,4 +107,4 @@ Phase 5 - Protocol: a small framed, transport-agnostic message set.
 - After each phase, summarize what you did, what you tested, and what's
   still uncertain.
 
-Start with Phase 0 only.
+Currently we're in Phase 2. Proceed henceforth <!-- this line should be modified after every Phase concludes  -->
